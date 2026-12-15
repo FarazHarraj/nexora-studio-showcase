@@ -1,4 +1,7 @@
-![Nexora Studio — Connect. Create. Control.](assets/banner.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/branding/mobile.svg">
+  <img src="./assets/banner.svg" width="100%" alt="Nexora Studio — Connect. Create. Control.">
+</picture>
 
 # Nexora Studio
 
