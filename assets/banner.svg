@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img">
+<title>NEXORA STUDIO — Connect. Create. Control.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#060f22"/><stop offset="1" stop-color="#102e62"/></linearGradient>
+<linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#8ce5ff"/><stop offset=".65" stop-color="#368cff"/><stop offset="1" stop-color="#1355ff"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+<g fill="none" transform="translate(1010 170) rotate(-22)">
+<rect x="-94" y="-94" width="188" height="188" rx="48" stroke="#488aff" stroke-opacity="0.58" stroke-width="2" transform="rotate(0)"/>
+<rect x="-103" y="-103" width="206" height="206" rx="48" stroke="#488aff" stroke-opacity="0.54" stroke-width="2" transform="rotate(4)"/>
+<rect x="-112" y="-112" width="224" height="224" rx="48" stroke="#488aff" stroke-opacity="0.51" stroke-width="2" transform="rotate(8)"/>
+<rect x="-121" y="-121" width="242" height="242" rx="48" stroke="#488aff" stroke-opacity="0.47" stroke-width="2" transform="rotate(12)"/>
+<rect x="-130" y="-130" width="260" height="260" rx="48" stroke="#488aff" stroke-opacity="0.43" stroke-width="2" transform="rotate(16)"/>
+<rect x="-139" y="-139" width="278" height="278" rx="48" stroke="#488aff" stroke-opacity="0.39" stroke-width="2" transform="rotate(20)"/>
+<rect x="-148" y="-148" width="296" height="296" rx="48" stroke="#488aff" stroke-opacity="0.36" stroke-width="2" transform="rotate(24)"/>
+<rect x="-157" y="-157" width="314" height="314" rx="48" stroke="#488aff" stroke-opacity="0.32" stroke-width="2" transform="rotate(28)"/>
+<rect x="-166" y="-166" width="332" height="332" rx="48" stroke="#488aff" stroke-opacity="0.28" stroke-width="2" transform="rotate(32)"/>
+<rect x="-175" y="-175" width="350" height="350" rx="48" stroke="#488aff" stroke-opacity="0.25" stroke-width="2" transform="rotate(36)"/>
+<rect x="-184" y="-184" width="368" height="368" rx="48" stroke="#488aff" stroke-opacity="0.21" stroke-width="2" transform="rotate(40)"/>
+<rect x="-193" y="-193" width="386" height="386" rx="48" stroke="#488aff" stroke-opacity="0.17" stroke-width="2" transform="rotate(44)"/>
+<rect x="-202" y="-202" width="404" height="404" rx="48" stroke="#488aff" stroke-opacity="0.14" stroke-width="2" transform="rotate(48)"/>
+<rect x="-211" y="-211" width="422" height="422" rx="48" stroke="#488aff" stroke-opacity="0.10" stroke-width="2" transform="rotate(52)"/>
+<rect x="-220" y="-220" width="440" height="440" rx="48" stroke="#488aff" stroke-opacity="0.06" stroke-width="2" transform="rotate(56)"/>
+</g>
+<path fill="url(#blue)" d="M924 106h100l-12 28h-57v24h48l-12 27h-36v49h-31zM1039 106h31v52h30v-52h31v128h-31v-49h-30v49h-31z" transform="translate(-16 0)"/>
+<g font-family="Arial" font-weight="bold">
+<path stroke="#388aff" stroke-width="6" d="M64 64h64"/>
+<text x="60" y="162" fill="#f7fbff" font-size="84" letter-spacing="2">NEXORA STUDIO</text>
+<text x="64" y="224" font-size="31" fill="#86caff">Connect. Create. Control.</text>
+<text x="64" y="281" font-size="27" fill="#ccddf7" font-weight="normal">Creator operations for Windows 11   ·   In development</text>
+</g></svg>
