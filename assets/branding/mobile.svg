@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="520" viewBox="0 0 680 520" role="img">
+<title>NEXORA STUDIO — Connect. Create. Control.</title>
+<rect width="680" height="520" rx="20" fill="#101820"/>
+<g transform="translate(564 108) scale(0.56)">
+<g fill="none" stroke="#263442" stroke-width="1.5">
+<path d="M-186 -167l372 214M-186 47l372 -214"/>
+<path d="M-186 -137l372 214M-186 77l372 -214"/>
+<path d="M-186 -107l372 214M-186 107l372 -214"/>
+<path d="M-186 -77l372 214M-186 137l372 -214"/>
+<path d="M-186 -47l372 214M-186 167l372 -214"/>
+<path d="M0 -151V151M-126 -120V120M126 -120V120" stroke-dasharray="4 7"/>
+</g>
+<g transform="translate(0 66)">
+<path d="M-126 0 0 72 126 0v13L0 85l-126-72Z" fill="#263442"/>
+<path d="M0 72 126 0v13L0 85Z" fill="#192630" opacity=".7"/>
+<path d="M-126 0 0-72 126 0 0 72Z" fill="#192630" stroke="#35DCC5" stroke-width="2"/>
+</g>
+<g transform="translate(0 8)">
+<path d="M-126 0 0 72 126 0v13L0 85l-126-72Z" fill="#263442"/>
+<path d="M0 72 126 0v13L0 85Z" fill="#192630" opacity=".7"/>
+<path d="M-126 0 0-72 126 0 0 72Z" fill="#192630" stroke="#35DCC5" stroke-width="2"/>
+</g>
+<g transform="translate(0 -50)">
+<path d="M-126 0 0 72 126 0v13L0 85l-126-72Z" fill="#263442"/>
+<path d="M0 72 126 0v13L0 85Z" fill="#35DCC5" opacity=".7"/>
+<path d="M-126 0 0-72 126 0 0 72Z" fill="#35DCC5" stroke="#35DCC5" stroke-width="2"/>
+</g>
+<path d="M-29 -82 56 -50 -29 -18Z" fill="#101820"/>
+<g fill="#35DCC5"><circle cx="-126" cy="-107" r="4"/><circle cx="126" cy="108" r="4"/></g>
+</g><g transform="translate(50 42) scale(.82)"><path fill="#35DCC5" d="M0 0h46L36 12H12v10h19l-9 11H12v17H0z"/><path fill="#E8EDF2" d="M38 16 50 2v19h17V0h12v50H67V33H50v17H38z"/></g><text x="46" y="166" font-family="Arial" font-size="43" font-weight="bold" letter-spacing="-1" fill="#E8EDF2">NEXORA STUDIO</text>
+<text x="48" y="236" font-family="Arial" font-size="34" font-weight="bold" letter-spacing="0" fill="#35DCC5">CONNECT. CREATE.</text>
+<text x="48" y="279" font-family="Arial" font-size="34" font-weight="bold" letter-spacing="0" fill="#35DCC5">CONTROL.</text>
+<path fill="#192630" d="M0 430h680v70q0 20-20 20H20Q0 520 0 500Z"/><text x="48" y="342" font-family="Arial" font-size="26" font-weight="normal" letter-spacing="0" fill="#E8EDF2">Windows 11 · Creator operations</text>
+<text x="48" y="381" font-family="Arial" font-size="26" font-weight="normal" letter-spacing="0" fill="#E8EDF2">Proprietary software · In development</text>
+<text x="48" y="483" font-family="Arial" font-size="23" font-weight="normal" letter-spacing="0" fill="#9CAEBE">A desktop workspace for creators.</text>
+
+</svg>
